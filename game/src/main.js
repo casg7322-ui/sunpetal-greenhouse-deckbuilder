@@ -26,8 +26,8 @@ function stagedRun() {
   let cur = run.floors[0][0];
   for (let f = 0; f < 6; f++) {
     cur.visited = true; run.at = cur.id;
-    const nextId = cur.next[Math.min(1, cur.next.length - 1)];
-    cur = nodeById(run, nextId);
+    const options = cur.next.map(id => nodeById(run, id));
+    cur = options.sort((a, b) => Math.abs(a.x - cur.x) - Math.abs(b.x - cur.x))[0];
   }
   run.log = [
     'Terrace 6: Elite Pest ★ defeated — Sunseed claimed.',

@@ -61,7 +61,7 @@
   .gardener:hover { transform: translateY(-4px); }
   .gardener.sel { border-color: #fb8c00; background: #fff8e1; transform: translateY(-6px) scale(1.03);
     box-shadow: 0 10px 0 #e4572e; }
-  .gardener svg { height: 150px; }
+  .gardener svg { height: 172px; }
   .gardener h3 { font-size: 30px; letter-spacing: .06em; }
   .gardener .gt { font-weight: 900; color: #e4572e; font-size: 17px; }
   .gardener p { font-size: 16px; font-weight: 700; color: #455a64; margin-top: 4px; }
@@ -77,8 +77,8 @@
     padding: 0 30px; gap: 10px; min-height: 0; }
   .fighter { display: flex; flex-direction: column; align-items: center; position: relative; }
   .fighter .art { filter: drop-shadow(0 10px 6px rgba(38,50,56,.35)); transition: transform .15s; }
-  .fighter.player .art svg { height: 300px; }
-  .fighter.enemy .art svg { height: 248px; }
+  .fighter.player .art svg { height: 278px; }
+  .fighter.enemy .art svg { height: 230px; }
   .fighter.enemy.boss .art svg { height: 360px; }
   .fighter.enemy { cursor: pointer; }
   .fighter.enemy.targetable .art { animation: bob .7s ease-in-out infinite alternate; }
@@ -104,7 +104,7 @@
     text-shadow: 2px 2px 0 #fff8e1; }
 
   .handbar { position: relative; z-index: 6; display: flex; align-items: flex-end; gap: 14px;
-    padding: 6px 22px 16px; }
+    padding: 6px 22px 10px; }
   .sunorb { width: 118px; height: 118px; border-radius: 50%; flex: none; display: flex; flex-direction: column;
     align-items: center; justify-content: center; background: radial-gradient(circle at 35% 30%, #fff9c4, #ffd54f 55%, #fb8c00);
     border: 5px solid #263238; box-shadow: 0 6px 0 #263238, 0 0 34px rgba(255,183,0,.75); }
@@ -113,13 +113,13 @@
   .piles { display: flex; flex-direction: column; gap: 8px; flex: none; }
   .pile { background: rgba(255,255,255,.95); border: 3px solid #263238; border-radius: 12px;
     font-weight: 900; font-size: 16px; padding: 6px 14px; text-align: center; }
-  .hand { flex: 1; display: flex; justify-content: center; align-items: flex-end; min-height: 262px; }
+  .hand { flex: 1; display: flex; justify-content: center; align-items: flex-end; min-height: 248px; }
   .endturn { flex: none; display: flex; flex-direction: column; gap: 8px; align-items: stretch; }
   .endturn .hint { text-align: center; font-weight: 800; font-size: 14px; background: rgba(255,255,255,.85);
     border-radius: 8px; padding: 3px 8px; }
 
   /* ---------- cards ---------- */
-  .card { width: 196px; height: 272px; flex: none; margin: 0 -7px; position: relative; cursor: pointer;
+  .card { width: 196px; height: 242px; flex: none; margin: 0 -7px; position: relative; cursor: pointer;
     background: #fffdf5; border: 5px solid #263238; border-radius: 18px; padding: 8px 10px;
     display: flex; flex-direction: column; box-shadow: 0 8px 14px rgba(38,50,56,.4);
     transition: transform .12s; transform-origin: 50% 100%; }
@@ -133,16 +133,16 @@
     font-weight: 900; font-size: 15px; border-radius: 8px; padding: 2px 9px; z-index: 2; }
   .card .cname { font-weight: 900; font-size: 19px; text-align: center; line-height: 1.05; min-height: 40px;
     display: grid; place-items: center; padding: 0 8px; }
-  .card .card-art-svg { width: 100%; height: 88px; border: 3px solid #263238; border-radius: 10px; }
+  .card .card-art-svg { width: 100%; height: 74px; border: 3px solid #263238; border-radius: 10px; }
   .card .ctype { text-align: center; font-weight: 900; font-size: 13px; letter-spacing: .14em; margin-top: 5px; }
   .card .ctext { text-align: center; font-weight: 700; font-size: 16.5px; line-height: 1.22; margin-top: 3px; flex: 1; }
   .card.r-common { background: #fffdf5; } .card.r-uncommon { background: #e3f2fd; border-color: #1565c0; }
   .card.r-rare { background: #fff3e0; border-color: #e65100; box-shadow: 0 0 18px rgba(251,140,0,.65), 0 8px 14px rgba(38,50,56,.4); }
   .card.r-starter { background: #f1f8e9; }
   .card .rar { text-align: center; font-size: 11px; font-weight: 900; letter-spacing: .2em; opacity: .65; }
-  .card.big { width: 248px; height: 344px; margin: 0 12px; }
+  .card.big { width: 248px; height: 326px; margin: 0 12px; }
   .card.big .cname { font-size: 24px; min-height: 50px; }
-  .card.big .card-art-svg { height: 116px; }
+  .card.big .card-art-svg { height: 134px; }
   .card.big .ctext { font-size: 20px; }
 
   /* ---------- map / panels ---------- */
@@ -158,18 +158,18 @@
   .log { flex: 1; overflow: hidden; font-size: 15px; font-weight: 700; color: #37474f; line-height: 1.45; }
   .mapfield { flex: 1; position: relative; }
   .mapfield svg.paths { position: absolute; inset: 0; width: 100%; height: 100%; }
-  .node { position: absolute; transform: translate(-50%, -50%); width: 74px; height: 74px; border-radius: 50%;
+  .node { position: absolute; transform: translate(-50%, -50%); width: 58px; height: 58px; border-radius: 50%;
     border: 5px solid #263238; color: #fff; display: flex; flex-direction: column; align-items: center;
     justify-content: center; font-weight: 900; box-shadow: 0 6px 0 rgba(38,50,56,.85); z-index: 2; }
-  .node .ni { font-size: 30px; line-height: 1; }
-  .node .nl { font-size: 10.5px; letter-spacing: .05em; }
+  .node .ni { font-size: 24px; line-height: 1; }
+  .node .nl { font-size: 8.5px; letter-spacing: .05em; }
   .node.locked { filter: grayscale(.65); opacity: .62; }
   .node.visited { background: #ffd54f !important; color: #263238; }
   .node.open { cursor: pointer; animation: pulse 1s ease-in-out infinite alternate; }
   .node.open:hover { transform: translate(-50%,-50%) scale(1.14); }
   @keyframes pulse { from { box-shadow: 0 6px 0 rgba(38,50,56,.85), 0 0 0 0 rgba(255,213,79,.9); }
                      to { box-shadow: 0 6px 0 rgba(38,50,56,.85), 0 0 0 16px rgba(255,213,79,0); } }
-  .node.boss { width: 104px; height: 104px; } .node.boss .ni { font-size: 44px; }
+  .node.boss { width: 90px; height: 90px; } .node.boss .ni { font-size: 38px; }
   .floorlab { position: absolute; left: 6px; transform: translateY(-50%); font-weight: 900; font-size: 14px;
     background: rgba(255,255,255,.85); border-radius: 8px; padding: 2px 9px; border: 2px solid #263238; z-index: 1; }
 

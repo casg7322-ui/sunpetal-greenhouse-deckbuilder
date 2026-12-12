@@ -1,6 +1,6 @@
 [
-  { "name": "1-title.jpg", "query": "?shot=title&seed=1" },
-  { "name": "2-combat.jpg", "query": "?shot=combat&seed=1" },
-  { "name": "3-map.jpg", "query": "?shot=map&seed=1" },
-  { "name": "4-reward.jpg", "query": "?shot=reward&seed=1" }
+  { "name": "1-title.jpg", "query": "?shot=title&seed=sunpetal-7" },
+  { "name": "2-combat.jpg", "query": "?shot=combat&seed=sunpetal-7" },
+  { "name": "3-map.jpg", "query": "?shot=map&seed=sunpetal-7" },
+  { "name": "4-reward.jpg", "query": "?shot=reward&seed=sunpetal-7" }
 ]

@@ -132,7 +132,7 @@ export function genMap(rng) {
     }
     floors.push(shuffled.map((type, i) => ({
       id: `${f}-${i}`, floor: f, col: i, cols: shuffled.length, type,
-      x: shuffled.length === 1 ? 0.5 : 0.18 + 0.64 * (i / (shuffled.length - 1)) + (rng() - 0.5) * 0.05,
+      x: shuffled.length === 1 ? 0.5 : 0.10 + 0.80 * (i / (shuffled.length - 1)) + (rng() - 0.5) * 0.04,
       next: [], visited: false,
     })));
   });
