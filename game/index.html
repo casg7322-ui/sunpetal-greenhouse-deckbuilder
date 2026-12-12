@@ -203,6 +203,33 @@
   .toast { position: absolute; z-index: 30; left: 50%; top: 18%; transform: translateX(-50%);
     background: #263238; color: #ffd54f; font-weight: 900; font-size: 26px; border-radius: 999px;
     padding: 12px 34px; border: 4px solid #ffd54f; pointer-events: none; }
+
+  /* ---------- fit 1280x720 (gate screenshot size) ---------- */
+  @media (max-width: 1400px), (max-height: 820px) {
+    .fighter.player .art svg { height: 196px; }
+    .fighter.enemy .art svg { height: 162px; }
+    .fighter.enemy.boss .art svg { height: 250px; }
+    .intent { font-size: 20px; padding: 3px 14px; top: -4px; }
+    .intent small { font-size: 12px; }
+    .nameplate { min-width: 158px; padding: 4px 10px 5px; }
+    .nameplate .nm { font-size: 17px; }
+    .hand { min-height: 202px; }
+    .card { width: 162px; height: 202px; margin: 0 -6px; }
+    .card .cname { font-size: 16px; min-height: 34px; }
+    .card .card-art-svg { height: 58px; }
+    .card .ctext { font-size: 14.5px; }
+    .card .cost { width: 44px; height: 44px; font-size: 23px; }
+    .card.big { width: 212px; height: 280px; }
+    .card.big .card-art-svg { height: 104px; }
+    .sunorb { width: 94px; height: 94px; } .sunorb .n { font-size: 34px; }
+    .btn { padding: 11px 24px; font-size: 20px; }
+    .gardener { width: 282px; } .gardener svg { height: 132px; }
+    .wordmark { font-size: min(10vw, 118px); }
+    .center h1 { font-size: 50px; }
+    .node { width: 48px; height: 48px; } .node .ni { font-size: 20px; }
+    .node.boss { width: 74px; height: 74px; }
+    .side { width: 262px; }
+  }
 </style>
 </head>
 <body>
